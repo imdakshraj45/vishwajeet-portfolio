@@ -1,0 +1,917 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' data:; connect-src 'self'; manifest-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self' mailto:">
+  <title>Vishwajeet Singh Jhala · Senior Embedded Software Developer</title>
+  <meta name="description" content="Vishwajeet Singh Jhala is a Senior Embedded Software Developer at Qualcomm, building firmware in Embedded C for battery charging, NB-IoT smart meters and self-service kiosks.">
+  <meta name="author" content="Vishwajeet Singh Jhala">
+  <meta name="theme-color" content="#090b0a">
+  <link rel="canonical" href="https://your-domain.com/">
+
+  <!-- Social previews (replace your-domain.com before deploying, see README) -->
+  <meta property="og:type" content="profile">
+  <meta property="og:site_name" content="Vishwajeet Singh Jhala">
+  <meta property="og:title" content="Vishwajeet Singh Jhala · Senior Embedded Software Developer">
+  <meta property="og:description" content="Firmware in Embedded C for battery charging, NB-IoT smart meters and self-service kiosks. STM32 · FreeRTOS · UART/SPI/USB · CoAP.">
+  <meta property="og:url" content="https://your-domain.com/">
+  <meta property="og:image" content="https://your-domain.com/assets/img/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Vishwajeet Singh Jhala, Senior Embedded Software Developer">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Vishwajeet Singh Jhala · Senior Embedded Software Developer">
+  <meta name="twitter:description" content="Firmware in Embedded C for battery charging, NB-IoT smart meters and self-service kiosks.">
+  <meta name="twitter:image" content="https://your-domain.com/assets/img/og-image.jpg">
+
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="assets/img/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+  <link rel="manifest" href="site.webmanifest">
+
+  <link rel="preload" href="assets/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/jetbrains-mono-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" as="image" href="assets/img/portrait-830.webp" imagesrcset="assets/img/portrait-480.webp 480w, assets/img/portrait-830.webp 830w" imagesizes="(max-width: 900px) 80vw, 460px">
+
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <script src="assets/js/theme-init.js" data-boot></script>
+  <script src="assets/js/main.js" defer></script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Vishwajeet Singh Jhala",
+    "jobTitle": "Senior Embedded Software Developer",
+    "worksFor": { "@type": "Organization", "name": "Qualcomm" },
+    "alumniOf": { "@type": "CollegeOrUniversity", "name": "College of Technology and Engineering, MPUAT, Udaipur" },
+    "address": { "@type": "PostalAddress", "addressLocality": "Hyderabad", "addressCountry": "IN" },
+    "knowsAbout": ["Embedded C", "FreeRTOS", "STM32", "NB-IoT", "CoAP", "UART", "SPI", "USB", "Battery charging firmware", "AT commands"],
+    "url": "https://your-domain.com/",
+    "image": "https://your-domain.com/assets/img/og-image.jpg",
+    "sameAs": ["https://www.linkedin.com/in/vishwajeet-singh-jhala-406051179/"]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <!-- Boot sequence (first visit per session only; skipped with reduced motion) -->
+  <div class="boot" id="boot" aria-hidden="true">
+    <div class="boot-inner">
+      <pre class="boot-log" id="bootLog"></pre>
+      <p class="boot-skip">Press any key to skip</p>
+    </div>
+  </div>
+
+  <!-- ============ HEADER ============ -->
+  <header class="nav" id="nav">
+    <div class="wrap nav-inner">
+      <a class="brand" href="#top" aria-label="Vishwajeet Singh Jhala, back to top">
+        <svg class="brand-chip" viewBox="0 0 40 40" aria-hidden="true">
+          <g class="brand-pins"><path d="M12 2v5M20 2v5M28 2v5M12 33v5M20 33v5M28 33v5M2 12h5M2 20h5M2 28h5M33 12h5M33 20h5M33 28h5"/></g>
+          <rect x="7" y="7" width="26" height="26" rx="5" class="brand-body"/>
+          <path class="brand-mark" d="M12.5 14.5l4 11 4-11M27.5 14.5v7.5a3.5 3.5 0 0 1-6.2 2.2"/>
+        </svg>
+        <span class="brand-text">Vishwajeet<span class="brand-dim">.jhala</span></span>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Primary">
+        <a href="#overview" data-nav="overview">Overview</a>
+        <a href="#pinout" data-nav="pinout">Skills</a>
+        <a href="#revisions" data-nav="revisions">Experience</a>
+        <a href="#builds" data-nav="builds">Projects</a>
+        <a href="#console" data-nav="console">Console</a>
+        <a href="#contact" data-nav="contact">Contact</a>
+      </nav>
+
+      <div class="nav-tools">
+        <div class="batt" id="batt" aria-hidden="true" title="Page charge: how far you've scrolled">
+          <span class="batt-body"><span class="batt-fill" id="battFill"></span>
+            <svg class="batt-bolt" viewBox="0 0 24 24"><path d="M13 2 4 14h7l-1 8 9-12h-7l1-8z"/></svg>
+          </span><span class="batt-cap"></span>
+          <span class="batt-pct" id="battPct">0%</span>
+        </div>
+
+        <button class="switch" id="themeToggle" type="button" role="switch" aria-checked="false" aria-label="Light (datasheet) theme">
+          <span class="switch-track">
+            <svg class="i switch-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 13A9 9 0 1 1 11 3a7 7 0 0 0 10 10z"/></svg>
+            <svg class="i switch-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+            <span class="switch-knob"></span>
+          </span>
+        </button>
+
+        <a class="btn btn-sm btn-outline nav-cv" href="assets/docs/Vishwajeet-Singh-Jhala-Resume.pdf" download>
+          <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg>
+          <span>Résumé</span>
+        </a>
+
+        <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="navLinks" aria-label="Open menu">
+          <svg class="i i-menu" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+          <svg class="i i-close" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="hero-bg" aria-hidden="true">
+        <div class="perf"></div>
+        <div class="hero-glow"></div>
+      </div>
+
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <p class="status rise">
+            <span class="led" aria-hidden="true"></span>
+            <span>Senior Embedded Software Developer</span>
+            <span class="status-at"><span class="status-sep">@</span> Qualcomm</span>
+          </p>
+
+          <h1 class="hero-title rise" id="hero-title">
+            <span class="ht-1">Vishwajeet</span>
+            <span class="ht-2">Singh Jhala</span>
+          </h1>
+
+          <p class="hero-type rise" aria-hidden="true">
+            <span class="prompt">&gt;</span> I write firmware for
+            <span class="type-wrap"><span class="type-target" id="typeTarget">battery chargers.</span><span class="caret"></span></span>
+          </p>
+          <p class="sr-only">I write firmware for battery chargers, NB-IoT gas meters and self-service kiosks.</p>
+
+          <p class="hero-lede rise">
+            <span data-years>5</span>+ years taking products from prototype to production in Embedded C, across STM32 and PIC
+            microcontrollers, NB-IoT modems and now battery-charging firmware. I like clean state machines,
+            patient debugging and code that holds up in the field.
+          </p>
+
+          <div class="hero-cta rise">
+            <a class="btn btn-gold" href="assets/docs/Vishwajeet-Singh-Jhala-Resume.pdf" download>
+              <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg>
+              <span>Download résumé</span>
+            </a>
+            <a class="btn btn-outline" href="#contact">
+              <span>Get in touch</span>
+              <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg>
+            </a>
+            <a class="btn btn-square" href="https://www.linkedin.com/in/vishwajeet-singh-jhala-406051179/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile (opens in a new tab)">
+              <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 10.5V17M8 7.2v.01M12 17v-6.5M12 13.2a2.7 2.7 0 0 1 5.2-1v4.8"/></svg>
+            </a>
+          </div>
+
+          <dl class="readouts rise">
+            <div class="ro"><dt>Years in firmware</dt><dd><span class="ro-ghost" aria-hidden="true">88</span><span class="ro-val"><span data-count data-years>5</span><small>+</small></span></dd></div>
+            <div class="ro"><dt>Companies</dt><dd><span class="ro-ghost" aria-hidden="true">88</span><span class="ro-val" data-count>3</span></dd></div>
+            <div class="ro"><dt>MCU families</dt><dd><span class="ro-ghost" aria-hidden="true">88</span><span class="ro-val" data-count>3</span></dd></div>
+            <div class="ro"><dt>Protocols</dt><dd><span class="ro-ghost" aria-hidden="true">88</span><span class="ro-val" data-count>5</span></dd></div>
+          </dl>
+        </div>
+
+        <div class="hero-visual rise">
+          <div class="rig" id="rig">
+            <div class="rig-glow" aria-hidden="true"></div>
+            <svg class="rig-svg" viewBox="0 0 560 520" aria-hidden="true" focusable="false"><defs><linearGradient id="chipG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#262d29"/><stop offset=".35" stop-color="#151a17"/><stop offset="1" stop-color="#0a0d0b"/></linearGradient><linearGradient id="pinG" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#9a6a22"/><stop offset=".5" stop-color="#f3cd7c"/><stop offset="1" stop-color="#9a6a22"/></linearGradient><linearGradient id="pinGv" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9a6a22"/><stop offset=".5" stop-color="#f3cd7c"/><stop offset="1" stop-color="#9a6a22"/></linearGradient><pattern id="mold" width="7" height="7" patternUnits="userSpaceOnUse"><circle cx="1.5" cy="1.5" r=".7" fill="#ffffff" fill-opacity=".05"/></pattern></defs><g class="traces"><path d="M53 226H43L29 212H6"/><path d="M507 226H517L531 212H554"/><path d="M53 253H36L22 239H15"/><path d="M507 253H524L538 239H545"/><path d="M53 280H29L15 266H24"/><path d="M507 280H531L545 266H536"/><path d="M53 307H43L29 293H33"/><path d="M507 307H517L531 293H527"/><path d="M53 334H36L22 320H6"/><path d="M507 334H524L538 320H554"/><path d="M53 361H29L15 375H15"/><path d="M507 361H531L545 375H545"/><path d="M53 388H43L29 402H24"/><path d="M507 388H517L531 402H536"/><path d="M53 415H36L22 429H33"/><path d="M507 415H524L538 429H527"/><path d="M53 442H29L15 456H6"/><path d="M507 442H531L545 456H554"/><path d="M53 469H43L29 483H15"/><path d="M507 469H517L531 483H545"/><path d="M104 179V169L52.5 117.5V24"/><path d="M104 509V520"/><path d="M143 179V160L98.9 115.9V61"/><path d="M143 509V520"/><path d="M182 179V151L145.3 114.3V28"/><path d="M182 509V520"/><path d="M221 179V169L191.8 139.8V65"/><path d="M221 509V520"/><path d="M260 179V160L238.2 138.2V32"/><path d="M260 509V520"/><path d="M299 179V151L320.6 129.4V69"/><path d="M299 509V520"/><path d="M338 179V169L367.0 140.0V36"/><path d="M338 509V520"/><path d="M377 179V160L413.5 123.5V73"/><path d="M377 509V520"/><path d="M416 179V151L459.9 107.1V40"/><path d="M416 509V520"/><path d="M455 179V169L506.3 117.7V77"/><path d="M455 509V520"/></g><g class="traces-hot"><path d="M53 226H43L29 212H6" pathLength="100"/><path d="M507 280H531L545 266H536" pathLength="100"/><path d="M53 307H43L29 293H33" pathLength="100"/><path d="M507 361H531L545 375H545" pathLength="100"/><path d="M53 388H43L29 402H24" pathLength="100"/><path d="M507 442H531L545 456H554" pathLength="100"/><path d="M53 469H43L29 483H15" pathLength="100"/><path d="M143 179V160L98.9 115.9V61" pathLength="100"/><path d="M260 179V160L238.2 138.2V32" pathLength="100"/><path d="M416 179V151L459.9 107.1V40" pathLength="100"/></g><g class="vias"><circle class="via" cx="6.0" cy="212.0" r="4.2"/><circle class="via" cx="554.0" cy="212.0" r="4.2"/><circle class="via" cx="24.0" cy="266.0" r="4.2"/><circle class="via" cx="536.0" cy="266.0" r="4.2"/><circle class="via" cx="6.0" cy="320.0" r="4.2"/><circle class="via" cx="554.0" cy="320.0" r="4.2"/><circle class="via" cx="24.0" cy="402.0" r="4.2"/><circle class="via" cx="536.0" cy="402.0" r="4.2"/><circle class="via" cx="6.0" cy="456.0" r="4.2"/><circle class="via" cx="554.0" cy="456.0" r="4.2"/><circle class="via" cx="52.5" cy="24.0" r="4.2"/><circle class="via" cx="98.9" cy="61.0" r="4.2"/><circle class="via" cx="145.3" cy="28.0" r="4.2"/><circle class="via" cx="191.8" cy="65.0" r="4.2"/><circle class="via" cx="238.2" cy="32.0" r="4.2"/><circle class="via" cx="320.6" cy="69.0" r="4.2"/><circle class="via" cx="367.0" cy="36.0" r="4.2"/><circle class="via" cx="413.5" cy="73.0" r="4.2"/><circle class="via" cx="459.9" cy="40.0" r="4.2"/><circle class="via" cx="506.3" cy="77.0" r="4.2"/></g><g class="pins"><rect x="53" y="221.5" width="17" height="9" rx="1.5" fill="url(#pinGv)"/><rect x="490" y="221.5" width="17" height="9" rx="1.5" fill="url(#pinGv)"/><rect x="53" y="248.5" width="17" height="9" rx="1.5" fill="url(#pinGv)"/><rect x="490" y="248.5" width="17" height="9" rx="1.5" fill="url(#pinGv)"/><rect x="53" y="275.5" width="17" height="9" rx="1.5" fill="url(#pinGv)"/><rect x="490" y="275.5" width="17" height="9" rx="1.5" fill="url(#pinGv)"/><rect x="53" y="302.5" width="17" height="9" rx="1.5" fill="url(#pinGv)"/><rect x="490" y="302.5" width="17" height="9" rx="1.5" fill="url(#pinGv)"/><rect x="53" y="329.5" width="17" height="9" rx="1.5" fill="url(#pinGv)"/><rect x="490" y="329.5" width="17" height="9" rx="1.5" fill="url(#pinGv)"/><rect x="53" y="356.5" width="17" height="9" rx="1.5" fill="url(#pinGv)"/><rect x="490" y="356.5" width="17" height="9" rx="1.5" fill="url(#pinGv)"/><rect x="53" y="383.5" width="17" height="9" rx="1.5" fill="url(#pinGv)"/><rect x="490" y="383.5" width="17" height="9" rx="1.5" fill="url(#pinGv)"/><rect x="53" y="410.5" width="17" height="9" rx="1.5" fill="url(#pinGv)"/><rect x="490" y="410.5" width="17" height="9" rx="1.5" fill="url(#pinGv)"/><rect x="53" y="437.5" width="17" height="9" rx="1.5" fill="url(#pinGv)"/><rect x="490" y="437.5" width="17" height="9" rx="1.5" fill="url(#pinGv)"/><rect x="53" y="464.5" width="17" height="9" rx="1.5" fill="url(#pinGv)"/><rect x="490" y="464.5" width="17" height="9" rx="1.5" fill="url(#pinGv)"/><rect x="99.5" y="179" width="9" height="17" rx="1.5" fill="url(#pinG)"/><rect x="99.5" y="492" width="9" height="17" rx="1.5" fill="url(#pinG)"/><rect x="138.5" y="179" width="9" height="17" rx="1.5" fill="url(#pinG)"/><rect x="138.5" y="492" width="9" height="17" rx="1.5" fill="url(#pinG)"/><rect x="177.5" y="179" width="9" height="17" rx="1.5" fill="url(#pinG)"/><rect x="177.5" y="492" width="9" height="17" rx="1.5" fill="url(#pinG)"/><rect x="216.5" y="179" width="9" height="17" rx="1.5" fill="url(#pinG)"/><rect x="216.5" y="492" width="9" height="17" rx="1.5" fill="url(#pinG)"/><rect x="255.5" y="179" width="9" height="17" rx="1.5" fill="url(#pinG)"/><rect x="255.5" y="492" width="9" height="17" rx="1.5" fill="url(#pinG)"/><rect x="294.5" y="179" width="9" height="17" rx="1.5" fill="url(#pinG)"/><rect x="294.5" y="492" width="9" height="17" rx="1.5" fill="url(#pinG)"/><rect x="333.5" y="179" width="9" height="17" rx="1.5" fill="url(#pinG)"/><rect x="333.5" y="492" width="9" height="17" rx="1.5" fill="url(#pinG)"/><rect x="372.5" y="179" width="9" height="17" rx="1.5" fill="url(#pinG)"/><rect x="372.5" y="492" width="9" height="17" rx="1.5" fill="url(#pinG)"/><rect x="411.5" y="179" width="9" height="17" rx="1.5" fill="url(#pinG)"/><rect x="411.5" y="492" width="9" height="17" rx="1.5" fill="url(#pinG)"/><rect x="450.5" y="179" width="9" height="17" rx="1.5" fill="url(#pinG)"/><rect x="450.5" y="492" width="9" height="17" rx="1.5" fill="url(#pinG)"/></g><rect class="chip-body" x="70" y="196" width="420" height="296" rx="16" fill="url(#chipG)"/><rect x="70" y="196" width="420" height="296" rx="16" fill="url(#mold)"/><rect class="chip-edge" x="70.5" y="196.5" width="419" height="295" rx="15.5"/><rect class="chip-bevel" x="80" y="206" width="400" height="276" rx="9"/><circle class="pin1" cx="96" cy="222" r="5.5"/><text class="silk silk-lg" x="112" y="227">VSJ-5000</text><text class="silk" x="112" y="243">EMBEDDED-C</text><text class="silk" x="466" y="227" text-anchor="end">REV 2026</text><text class="silk" x="466" y="243" text-anchor="end">MADE IN UDAIPUR</text><text class="silk silk-ref" x="66" y="170" text-anchor="end">U1</text></svg>
+            <img class="rig-portrait"
+                 src="assets/img/portrait-830.webp"
+                 srcset="assets/img/portrait-480.webp 480w, assets/img/portrait-830.webp 830w"
+                 sizes="(max-width: 900px) 80vw, 460px"
+                 width="830" height="800"
+                 alt="Portrait of Vishwajeet Singh Jhala in a dark suit and patterned tie, smiling"
+                 fetchpriority="high" decoding="async">
+            <div class="probe probe-a" aria-hidden="true"><span class="probe-dot g"></span>UART0 · 115200 8N1</div>
+            <div class="probe probe-b" aria-hidden="true">
+              <svg class="i" viewBox="0 0 24 24"><path d="M13 2 4 14h7l-1 8 9-12h-7l1-8z"/></svg>BC1.2 · charger detected
+            </div>
+            <div class="probe probe-c" aria-hidden="true"><span class="bars"><i></i><i></i><i></i><i></i></span>NB-IoT · CoAP/UDP</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Logic-analyser strip: decodes a UART stream in real time -->
+      <div class="la" aria-hidden="true">
+        <div class="la-label">
+          <span class="la-ch">D0</span>
+          <span class="la-name">UART_TX</span>
+          <span class="la-baud">115200 · 8N1</span>
+        </div>
+        <div class="la-view"><div class="la-track" id="laTrack"></div></div>
+        <div class="la-meta"><span>1 bit</span><span>8.68 µs</span></div>
+      </div>
+    </section>
+
+    <!-- ============ 0x01 OVERVIEW (datasheet) ============ -->
+    <section class="sec" id="overview" aria-labelledby="overview-title">
+      <div class="wrap">
+        <header class="sec-head reveal">
+          <p class="sec-tag"><span class="pad" aria-hidden="true"></span>0x01 · Overview</p>
+          <h2 class="sec-title" id="overview-title">The datasheet, <em>in short.</em></h2>
+        </header>
+
+        <div class="ds reveal">
+          <div class="ds-head">
+            <div>
+              <p class="ds-part">VSJ-5000</p>
+              <p class="ds-sub">Embedded firmware engineer · Senior grade</p>
+            </div>
+            <div class="ds-badges">
+              <span class="ds-badge">Embedded C</span>
+              <span class="ds-badge">FreeRTOS</span>
+              <span class="ds-badge">NB-IoT</span>
+              <span class="ds-badge">Charging FW</span>
+            </div>
+          </div>
+
+          <div class="ds-grid">
+            <div class="ds-col">
+              <h3 class="ds-h"><span>1</span>General description</h3>
+              <p class="ds-lead">
+                The VSJ-5000 is an embedded software engineer with <span data-years>5</span>+ years of production experience across
+                <strong>battery charging</strong>, <strong>smart metering</strong> and <strong>self-service kiosk</strong> products.
+                It runs Embedded C, FreeRTOS and AT-command scripting, and talks to STM32, PIC and Arduino
+                microcontrollers over UART, SPI and USB.
+              </p>
+              <p>
+                It is happiest guiding a product from prototype to production: designing logical, modular firmware,
+                then debugging it until it behaves, on the bench and in the field.
+              </p>
+
+              <h3 class="ds-h"><span>2</span>Features</h3>
+              <ul class="ds-list">
+                <li>Charging firmware: CR implementation, porting and mainlining</li>
+                <li>NB-IoT WAN applications over UDP and CoAP on IPv4</li>
+                <li>Finite-state machines built with a structured recipe method</li>
+                <li>Power Saving Mode for energy-efficient devices</li>
+                <li>Unit-test frameworks, Doxygen and MISRA-C compliant code</li>
+                <li>On-target debugging with JTAG and J-Link; Wireshark log analysis</li>
+              </ul>
+
+              <h3 class="ds-h"><span>3</span>Applications</h3>
+              <ul class="ds-apps">
+                <li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="7" width="16" height="10" rx="2"/><path d="M22 11v2"/><path d="M11 9l-2 3h4l-2 3"/></svg>Battery charging &amp; fuel gauging</li>
+                <li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="13" r="7"/><path d="M12 13l3-3"/><path d="M9 3h6"/></svg>Smart gas metering over NB-IoT</li>
+                <li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M9 6h6M9 10h6M10 18h4"/></svg>Self-service kiosks and dispensers</li>
+              </ul>
+            </div>
+
+            <div class="ds-col">
+              <h3 class="ds-h"><span>4</span>Key specifications</h3>
+              <table class="spec">
+                <caption class="sr-only">Key specifications</caption>
+                <thead><tr><th scope="col">Parameter</th><th scope="col">Value</th></tr></thead>
+                <tbody>
+                  <tr><th scope="row">Experience</th><td><span data-years>5</span>+ years (since Oct 2021)</td></tr>
+                  <tr><th scope="row">Current role</th><td>Senior Embedded Software Developer, Qualcomm</td></tr>
+                  <tr><th scope="row">Core language</th><td>C / Embedded C</td></tr>
+                  <tr><th scope="row">Microcontrollers</th><td>STM32L4xx · PIC · Arduino</td></tr>
+                  <tr><th scope="row">NB-IoT modules</th><td>TN-23 · TX-62 · EXS-82</td></tr>
+                  <tr><th scope="row">RTOS</th><td>FreeRTOS</td></tr>
+                  <tr><th scope="row">Interfaces</th><td>UART · SPI · USB</td></tr>
+                  <tr><th scope="row">Network</th><td>NB-IoT · UDP · CoAP · IPv4</td></tr>
+                  <tr><th scope="row">Charging</th><td>BC1.2 · battery gauging · SOC</td></tr>
+                  <tr><th scope="row">Debug</th><td>JTAG · J-Link · Wireshark</td></tr>
+                  <tr><th scope="row">Standards</th><td>MISRA C · C coding guidelines</td></tr>
+                  <tr><th scope="row">Education</th><td>B.Tech, ECE · MPUAT, 2021</td></tr>
+                  <tr><th scope="row">Location</th><td>Hyderabad, India · open to relocate</td></tr>
+                </tbody>
+              </table>
+
+              <h3 class="ds-h"><span>5</span>Ordering information</h3>
+              <div class="order">
+                <p class="order-row"><span>Part number</span><strong>VSJ-5000</strong></p>
+                <p class="order-row"><span>Availability</span><strong>Open to relocate</strong></p>
+                <div class="order-cta">
+                  <a class="btn btn-sm btn-gold" href="assets/docs/Vishwajeet-Singh-Jhala-Resume.pdf" download>
+                    <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg>
+                    <span>Full datasheet (PDF)</span>
+                  </a>
+                  <a class="btn btn-sm btn-outline" href="#contact"><span>Get in touch</span></a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 0x02 PINOUT (skills) ============ -->
+    <section class="sec sec-alt" id="pinout" aria-labelledby="pinout-title">
+      <div class="wrap">
+        <header class="sec-head reveal">
+          <p class="sec-tag"><span class="pad" aria-hidden="true"></span>0x02 · Pin configuration</p>
+          <h2 class="sec-title" id="pinout-title">Every skill, <em>wired to a pin.</em></h2>
+          <p class="sec-lede">Hover, tap or tab through the pins. Each one maps to something I use in production, and where I used it.</p>
+        </header>
+
+        <div class="pinout reveal">
+          <div class="dip" id="dip">
+            <ul class="dip-col dip-l">
+              <li><button class="pin" type="button" data-pin="1" data-g="pwr"><span class="pin-name">VDD</span><span class="pin-num">1</span><span class="pin-leg"></span></button></li>
+              <li><button class="pin" type="button" data-pin="2" data-g="core"><span class="pin-name">EMB_C</span><span class="pin-num">2</span><span class="pin-leg"></span></button></li>
+              <li><button class="pin" type="button" data-pin="3" data-g="core"><span class="pin-name">AT_CMD</span><span class="pin-num">3</span><span class="pin-leg"></span></button></li>
+              <li><button class="pin" type="button" data-pin="4" data-g="core"><span class="pin-name">RTOS</span><span class="pin-num">4</span><span class="pin-leg"></span></button></li>
+              <li><button class="pin" type="button" data-pin="5" data-g="core"><span class="pin-name">FSM</span><span class="pin-num">5</span><span class="pin-leg"></span></button></li>
+              <li><button class="pin" type="button" data-pin="6" data-g="hw"><span class="pin-name">STM32</span><span class="pin-num">6</span><span class="pin-leg"></span></button></li>
+              <li><button class="pin" type="button" data-pin="7" data-g="hw"><span class="pin-name">PIC</span><span class="pin-num">7</span><span class="pin-leg"></span></button></li>
+              <li><button class="pin" type="button" data-pin="8" data-g="hw"><span class="pin-name">ARDUINO</span><span class="pin-num">8</span><span class="pin-leg"></span></button></li>
+              <li><button class="pin" type="button" data-pin="9" data-g="hw"><span class="pin-name">NB_MOD</span><span class="pin-num">9</span><span class="pin-leg"></span></button></li>
+              <li><button class="pin" type="button" data-pin="10" data-g="core"><span class="pin-name">CHG</span><span class="pin-num">10</span><span class="pin-leg"></span></button></li>
+              <li><button class="pin" type="button" data-pin="11" data-g="core"><span class="pin-name">PSM</span><span class="pin-num">11</span><span class="pin-leg"></span></button></li>
+              <li><button class="pin" type="button" data-pin="12" data-g="pwr"><span class="pin-name">GND</span><span class="pin-num">12</span><span class="pin-leg"></span></button></li>
+            </ul>
+
+            <div class="dip-body" aria-hidden="true">
+              <span class="dip-notch"></span>
+              <span class="dip-dot"></span>
+              <span class="dip-mark">VSJ-5000</span>
+              <span class="dip-sub">DIP-24 · FIRMWARE</span>
+            </div>
+
+            <ul class="dip-col dip-r">
+              <li><button class="pin" type="button" data-pin="24" data-g="comm"><span class="pin-leg"></span><span class="pin-num">24</span><span class="pin-name">UART</span></button></li>
+              <li><button class="pin" type="button" data-pin="23" data-g="comm"><span class="pin-leg"></span><span class="pin-num">23</span><span class="pin-name">SPI</span></button></li>
+              <li><button class="pin" type="button" data-pin="22" data-g="comm"><span class="pin-leg"></span><span class="pin-num">22</span><span class="pin-name">USB</span></button></li>
+              <li><button class="pin" type="button" data-pin="21" data-g="comm"><span class="pin-leg"></span><span class="pin-num">21</span><span class="pin-name">UDP</span></button></li>
+              <li><button class="pin" type="button" data-pin="20" data-g="comm"><span class="pin-leg"></span><span class="pin-num">20</span><span class="pin-name">COAP</span></button></li>
+              <li><button class="pin" type="button" data-pin="19" data-g="comm"><span class="pin-leg"></span><span class="pin-num">19</span><span class="pin-name">NB_IOT</span></button></li>
+              <li><button class="pin" type="button" data-pin="18" data-g="comm"><span class="pin-leg"></span><span class="pin-num">18</span><span class="pin-name">THRIFT</span></button></li>
+              <li><button class="pin" type="button" data-pin="17" data-g="dbg"><span class="pin-leg"></span><span class="pin-num">17</span><span class="pin-name">JTAG</span></button></li>
+              <li><button class="pin" type="button" data-pin="16" data-g="dbg"><span class="pin-leg"></span><span class="pin-num">16</span><span class="pin-name">WSHARK</span></button></li>
+              <li><button class="pin" type="button" data-pin="15" data-g="dbg"><span class="pin-leg"></span><span class="pin-num">15</span><span class="pin-name">UTEST</span></button></li>
+              <li><button class="pin" type="button" data-pin="14" data-g="dbg"><span class="pin-leg"></span><span class="pin-num">14</span><span class="pin-name">MISRA</span></button></li>
+              <li><button class="pin" type="button" data-pin="13" data-g="dbg"><span class="pin-leg"></span><span class="pin-num">13</span><span class="pin-name">GIT</span></button></li>
+            </ul>
+          </div>
+
+          <aside class="pin-detail" id="pinDetail" aria-live="polite">
+            <div class="pd-top">
+              <span class="pd-num" id="pdNum">PIN 02</span>
+              <span class="pd-group" id="pdGroup" data-g="core">Core</span>
+            </div>
+            <h3 class="pd-name" id="pdName">EMB_C</h3>
+            <p class="pd-full" id="pdFull">Embedded C</p>
+            <p class="pd-desc" id="pdDesc">The primary language: bare-metal and RTOS firmware written to C coding guidelines and MISRA rules, from kiosks to smart meters to charging firmware.</p>
+            <div class="pd-scope" aria-hidden="true">
+              <span class="pd-scope-lbl" id="pdWaveLbl">'EMB_C' on the wire · UART 8N1</span>
+              <svg class="pd-wave" id="pdWave" viewBox="0 0 320 60" preserveAspectRatio="none"><path d=""/></svg>
+            </div>
+            <p class="pd-used"><span>Used at</span><span id="pdUsed">Lipi · Secure Meters · Qualcomm</span></p>
+          </aside>
+        </div>
+
+        <ul class="legend reveal" aria-label="Pin groups">
+          <li data-g="core">Core firmware</li>
+          <li data-g="hw">MCUs &amp; modules</li>
+          <li data-g="comm">Buses &amp; protocols</li>
+          <li data-g="dbg">Debug &amp; quality</li>
+          <li data-g="pwr">Power rails</li>
+        </ul>
+
+        <!-- Toolchain as a bill of materials -->
+        <div class="bom reveal">
+          <div class="bom-head">
+            <h3 class="bom-title">Toolchain <span>· bill of materials</span></h3>
+            <span class="bom-count">13 line items</span>
+          </div>
+          <div class="bom-scroll">
+            <table class="bom-table">
+              <thead><tr><th scope="col">Ref</th><th scope="col">Part</th><th scope="col">Function</th><th scope="col">Class</th></tr></thead>
+              <tbody>
+                <tr><td>U1</td><th scope="row">Keil µVision</th><td>IDE, build and debug for ARM Cortex-M</td><td><span class="cls">IDE</span></td></tr>
+                <tr><td>U2</td><th scope="row">System Workbench for STM32</th><td>Eclipse-based STM32 development</td><td><span class="cls">IDE</span></td></tr>
+                <tr><td>U3</td><th scope="row">STM32CubeMX</th><td>Pin, clock and peripheral configuration</td><td><span class="cls">Config</span></td></tr>
+                <tr><td>U4</td><th scope="row">Arduino IDE</th><td>Prototyping and board bring-up</td><td><span class="cls">IDE</span></td></tr>
+                <tr><td>J1</td><th scope="row">JTAG · J-Link</th><td>On-chip debugging, breakpoints, flashing</td><td><span class="cls">Debug</span></td></tr>
+                <tr><td>J2</td><th scope="row">Docklight</th><td>Serial protocol testing and simulation</td><td><span class="cls">Serial</span></td></tr>
+                <tr><td>J3</td><th scope="row">ZoC</th><td>Terminal scripting for NB-IoT command flows</td><td><span class="cls">Serial</span></td></tr>
+                <tr><td>TP1</td><th scope="row">Wireshark</th><td>Network-layer log analysis</td><td><span class="cls">Debug</span></td></tr>
+                <tr><td>TP2</td><th scope="row">Sony Altair tool</th><td>NB-IoT modem debugging</td><td><span class="cls">Debug</span></td></tr>
+                <tr><td>R1</td><th scope="row">Git</th><td>Version control in Agile teams</td><td><span class="cls">VCS</span></td></tr>
+                <tr><td>R2</td><th scope="row">Beyond Compare</th><td>Diffs, merges and code reviews</td><td><span class="cls">Util</span></td></tr>
+                <tr><td>R3</td><th scope="row">Doxygen</th><td>Source-level documentation</td><td><span class="cls">Docs</span></td></tr>
+                <tr><td>R4</td><th scope="row">Notepad++</th><td>Quick edits, logs and scripts</td><td><span class="cls">Util</span></td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 0x03 REVISION HISTORY (experience) ============ -->
+    <section class="sec" id="revisions" aria-labelledby="rev-title">
+      <div class="wrap">
+        <header class="sec-head reveal">
+          <p class="sec-tag"><span class="pad" aria-hidden="true"></span>0x03 · Revision history</p>
+          <h2 class="sec-title" id="rev-title">Three companies, <em>one changelog.</em></h2>
+          <p class="sec-lede">Every role is a firmware release. Newest at the top, <code>HEAD</code> is where I work today.</p>
+        </header>
+
+        <p class="diff-key reveal" aria-label="Changelog key">
+          <span class="dk-item"><span class="dk add">ADD</span> built or shipped</span>
+          <span class="dk-item"><span class="dk fix">FIX</span> debugged or improved</span>
+          <span class="dk-item"><span class="dk test">TEST</span> verified or validated</span>
+        </p>
+
+        <ol class="revs" id="revs">
+          <!-- REV 3 · Qualcomm -->
+          <li class="rev is-head reveal">
+            <div class="rev-rail" aria-hidden="true"><span class="rev-node"></span></div>
+            <div class="rev-meta">
+              <span class="rev-tag">REV 3.0</span>
+              <span class="head-tag">HEAD</span>
+              <time class="rev-time" datetime="2025-08">Aug 2025 → Present</time>
+              <span class="rev-dur" data-from="2025-08" data-to="now">1 yr 4 mos</span>
+              <span class="rev-loc">Hyderabad, Telangana</span>
+            </div>
+            <article class="rev-card">
+              <header class="rev-head">
+                <span class="logo-tile"><img src="assets/img/logos/qualcomm.svg" alt="" width="30" height="30" loading="lazy"></span>
+                <div class="rev-who">
+                  <h3>Qualcomm</h3>
+                  <p>Senior Embedded Software Developer</p>
+                </div>
+              </header>
+              <ul class="diff">
+                <li><span class="dk add">ADD</span>Implements charging-firmware change requests, then ports and mainlines them.</li>
+                <li><span class="dk fix">FIX</span>Debugs and resolves critical issues: charging current, SOC inaccuracies, interrupts and reboot failures.</li>
+                <li><span class="dk add">ADD</span>Works across charger-domain architecture and power management, including BC1.2 and advanced charger features such as Rev X2.</li>
+                <li><span class="dk test">TEST</span>Battery gauging and SOC validation; level-zero testing, charge-cycle validation and edge-case analysis.</li>
+              </ul>
+              <ul class="chips" aria-label="Tech used">
+                <li>Charging firmware</li><li>BC1.2</li><li>Fuel gauge / SOC</li><li>Power management</li><li>Git</li><li>Agile</li>
+              </ul>
+            </article>
+          </li>
+
+          <!-- REV 2 · Secure Meters -->
+          <li class="rev reveal">
+            <div class="rev-rail" aria-hidden="true"><span class="rev-node"></span></div>
+            <div class="rev-meta">
+              <span class="rev-tag">REV 2.0</span>
+              <time class="rev-time" datetime="2022-12">Dec 2022 → Jul 2025</time>
+              <span class="rev-dur" data-from="2022-12" data-to="2025-07">2 yrs 8 mos</span>
+            </div>
+            <article class="rev-card">
+              <header class="rev-head">
+                <span class="logo-tile"><img src="assets/img/logos/secure-meters.png" alt="" width="34" height="34" loading="lazy"></span>
+                <div class="rev-who">
+                  <h3>Secure Meters Ltd.</h3>
+                  <p>Senior Embedded Software Developer</p>
+                </div>
+              </header>
+
+              <p class="rev-proj"><span>Project</span>Electronic Gas Meter (eGM)</p>
+              <ul class="diff">
+                <li><span class="dk add">ADD</span>Developed the WAN application that moves the gas meter's data over NB-IoT.</li>
+                <li><span class="dk add">ADD</span>Designed a finite-state machine with a structured recipe method: modular, scalable and simple to extend.</li>
+                <li><span class="dk add">ADD</span>Integrated and customised an AT-command library to support multiple NB-IoT modules (TN-23 &amp; TX-62).</li>
+                <li><span class="dk add">ADD</span>Implemented Power Saving Mode, plus data encryption and decryption for the communication protocol.</li>
+                <li><span class="dk fix">FIX</span>Hunted blocker bugs with JTAG; analysed network logs in Wireshark and the Sony Altair tool to improve reliability in low-coverage areas.</li>
+                <li><span class="dk test">TEST</span>Built a unit-test framework for libraries and WAN apps; ensured NB-IoT IPv4 compliance across bands over UDP and CoAP.</li>
+              </ul>
+
+              <p class="rev-proj"><span>Team</span>Technical Exploration Group (TEG)</p>
+              <ul class="diff">
+                <li><span class="dk add">ADD</span>Built a reusable Thrift protocol library; implemented UDP and CoAP communication.</li>
+                <li><span class="dk add">ADD</span>Interfaced an NB-IoT engine with an STM32 controller over UART.</li>
+                <li><span class="dk test">TEST</span>Wrote ZoC scripts to exercise NB module communication and command flows.</li>
+              </ul>
+              <ul class="chips" aria-label="Tech used">
+                <li>NB-IoT</li><li>CoAP</li><li>UDP</li><li>AT commands</li><li>FSM</li><li>STM32</li><li>JTAG</li><li>Wireshark</li>
+              </ul>
+            </article>
+          </li>
+
+          <!-- REV 1 · Lipi Data Systems -->
+          <li class="rev reveal">
+            <div class="rev-rail" aria-hidden="true"><span class="rev-node"></span></div>
+            <div class="rev-meta">
+              <span class="rev-tag">REV 1.0</span>
+              <time class="rev-time" datetime="2021-10">Oct 2021 → Nov 2022</time>
+              <span class="rev-dur" data-from="2021-10" data-to="2022-11">1 yr 2 mos</span>
+              <span class="rev-loc">Udaipur, Rajasthan</span>
+            </div>
+            <article class="rev-card">
+              <header class="rev-head">
+                <span class="logo-tile"><img src="assets/img/logos/lipi.png" alt="" width="34" height="34" loading="lazy"></span>
+                <div class="rev-who">
+                  <h3>Lipi Data Systems Ltd.</h3>
+                  <p>Graduate Engineer Trainee · Embedded Developer</p>
+                </div>
+              </header>
+              <ul class="diff">
+                <li><span class="dk add">ADD</span>Firmware for three kiosks: metro token vending, passbook dispenser &amp; printing, and vaccine dispenser.</li>
+                <li><span class="dk add">ADD</span>Integrated sensors, LEDs, motors and stepper motors on STM32 (with STM32CubeMX) and PIC, over USB and UART.</li>
+                <li><span class="dk add">ADD</span>Learned and shipped on FreeRTOS; followed C coding guidelines and MISRA standards.</li>
+                <li><span class="dk test">TEST</span>Wrote test code, found issues in ongoing projects and supported production and validation teams.</li>
+              </ul>
+              <ul class="chips" aria-label="Tech used">
+                <li>STM32</li><li>PIC</li><li>FreeRTOS</li><li>USB</li><li>UART</li><li>MISRA C</li>
+              </ul>
+            </article>
+          </li>
+
+          <!-- REV 0 · Education -->
+          <li class="rev rev-root reveal">
+            <div class="rev-rail" aria-hidden="true"><span class="rev-node"></span></div>
+            <div class="rev-meta">
+              <span class="rev-tag">REV 0.1</span>
+              <time class="rev-time" datetime="2021">2021</time>
+              <span class="rev-loc">Udaipur, Rajasthan</span>
+            </div>
+            <article class="rev-card rev-card-slim">
+              <header class="rev-head">
+                <span class="logo-tile logo-tile-ink">
+                  <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11v5c3 2 9 2 12 0v-5"/><path d="M22 9v6"/></svg>
+                </span>
+                <div class="rev-who">
+                  <h3>Initial commit</h3>
+                  <p>B.Tech, Electronics &amp; Communication Engineering · College of Technology and Engineering, MPUAT</p>
+                </div>
+              </header>
+            </article>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============ 0x04 BUILDS (projects) ============ -->
+    <section class="sec sec-alt" id="builds" aria-labelledby="builds-title">
+      <div class="wrap">
+        <header class="sec-head reveal">
+          <p class="sec-tag"><span class="pad" aria-hidden="true"></span>0x04 · Featured builds</p>
+          <h2 class="sec-title" id="builds-title">Work, <em>on the scope.</em></h2>
+          <p class="sec-lede">Four bodies of work, each with a live visual of what the firmware is actually doing.</p>
+        </header>
+
+        <!-- Build 1: Charging -->
+        <article class="build reveal">
+          <div class="screen" data-anim="charge">
+            <div class="screen-bar">
+              <span class="ch ch1">CH1 I<sub>BAT</sub></span>
+              <span class="ch ch2">CH2 V<sub>BAT</sub></span>
+              <span class="screen-run"><span class="run-dot"></span>RUN</span>
+            </div>
+            <div class="screen-body grat">
+              <svg class="charge-svg" viewBox="0 0 400 220" preserveAspectRatio="none" aria-hidden="true">
+                <defs><clipPath id="chargeClip"><rect id="chargeClipRect" x="0" y="0" width="400" height="220"/></clipPath></defs>
+                <g class="phase-lines">
+                  <path d="M24 0V220M220 0V220M372 0V220"/>
+                </g>
+                <g clip-path="url(#chargeClip)">
+                  <path class="tr tr-i" id="trI" d=""/>
+                  <path class="tr tr-v" id="trV" d=""/>
+                </g>
+                <line class="cursor" id="chargeCursor" x1="400" y1="0" x2="400" y2="220"/>
+              </svg>
+              <div class="phase-lbls" aria-hidden="true">
+                <span class="pl-pre">PRE</span><span class="pl-cc">CC</span><span class="pl-cv">CV</span><span class="pl-full">FULL</span>
+              </div>
+              <div class="soc" aria-hidden="true">
+                <span class="soc-batt"><span class="soc-fill" id="socFill"></span></span>
+                <span class="soc-val"><span id="socVal">100</span><small>%</small></span>
+                <span class="soc-lbl">SOC</span>
+              </div>
+            </div>
+          </div>
+          <div class="build-copy">
+            <p class="build-meta"><span class="bm-co">Qualcomm</span><span>2025 → now</span></p>
+            <h3 class="build-title">Battery-charging firmware</h3>
+            <p>Charger-domain firmware work: implementing change requests, porting and mainlining them, and chasing down
+              the hard bugs, from charging-current and SOC inaccuracies to interrupts and reboot failures.</p>
+            <ul class="ticks">
+              <li>BC1.2 charger detection and advanced charger features</li>
+              <li>Battery gauging and state-of-charge validation</li>
+              <li>Level-zero tests, charge-cycle validation and edge cases</li>
+            </ul>
+            <ul class="chips"><li>Embedded C</li><li>Power management</li><li>Fuel gauge</li><li>Git</li></ul>
+          </div>
+        </article>
+
+        <!-- Build 2: eGM -->
+        <article class="build build-flip reveal">
+          <div class="screen" data-anim="fsm">
+            <div class="screen-bar">
+              <span class="ch ch2">eGM · WAN FSM</span>
+              <span class="sig" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+              <span class="screen-run"><span class="run-dot"></span>NB-IoT</span>
+            </div>
+            <div class="screen-body grat">
+              <svg class="fsm-svg" viewBox="0 0 400 210" aria-hidden="true">
+                <defs>
+                  <marker id="arw" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1 9 5 0 9z" class="arw"/></marker>
+                </defs>
+                <g class="fsm-edges">
+                  <path d="M62 88 C 80 58 92 46 104 42" marker-end="url(#arw)"/>
+                  <path d="M178 34 H 222" marker-end="url(#arw)"/>
+                  <path d="M296 42 C 312 48 326 62 338 86" marker-end="url(#arw)"/>
+                  <path d="M336 122 C 316 156 284 172 250 176" marker-end="url(#arw)"/>
+                  <path d="M246 192 C 296 196 350 172 368 128" marker-end="url(#arw)"/>
+                </g>
+                <text class="fsm-edge-lbl" x="226" y="160">sleep</text>
+                <text class="fsm-edge-lbl" x="322" y="194">wake</text>
+                <g class="fsm-nodes">
+                  <g class="node" data-s="0"><rect x="6" y="92" width="80" height="32" rx="16"/><text x="46" y="112">BOOT</text></g>
+                  <g class="node" data-s="1"><rect x="96" y="18" width="84" height="32" rx="16"/><text x="138" y="38">ATTACH</text></g>
+                  <g class="node" data-s="2"><rect x="222" y="18" width="88" height="32" rx="16"/><text x="266" y="38">REGISTER</text></g>
+                  <g class="node" data-s="3"><rect x="314" y="92" width="80" height="32" rx="16"/><text x="354" y="112">TX CoAP</text></g>
+                  <g class="node" data-s="4"><rect x="160" y="166" width="88" height="32" rx="16"/><text x="204" y="186">PSM</text></g>
+                </g>
+                <text class="fsm-center" x="200" y="104">recipe-driven</text>
+                <text class="fsm-center fsm-center-2" x="200" y="120">state machine</text>
+              </svg>
+            </div>
+            <div class="screen-foot mono" aria-hidden="true"><span class="sf-cmd" id="fsmCmd">&gt; AT+CEREG?</span><span class="sf-res" id="fsmRes">+CEREG: 0,1</span></div>
+          </div>
+          <div class="build-copy">
+            <p class="build-meta"><span class="bm-co">Secure Meters</span><span>2022 → 2025</span></p>
+            <h3 class="build-title">Electronic Gas Meter over NB-IoT</h3>
+            <p>The WAN application that lets a gas meter send its data over NB-IoT: a recipe-driven finite-state machine
+              on top of an AT-command library that works with more than one modem (TN-23 and TX-62).</p>
+            <ul class="ticks">
+              <li>Power Saving Mode for energy efficiency</li>
+              <li>Encrypted payloads, memory management and error handling</li>
+              <li>Reliability work in low-coverage areas with Wireshark and Sony Altair</li>
+              <li>Unit-test framework for libraries and WAN apps</li>
+            </ul>
+            <ul class="chips"><li>NB-IoT</li><li>CoAP / UDP</li><li>IPv4</li><li>AT commands</li><li>FSM</li></ul>
+          </div>
+        </article>
+
+        <!-- Build 3: Kiosks -->
+        <article class="build reveal">
+          <div class="screen" data-anim="stepper">
+            <div class="screen-bar">
+              <span class="ch ch1">MOTOR · STEP/DIR</span>
+              <span class="screen-run"><span class="run-dot"></span>RUN</span>
+            </div>
+            <div class="screen-body grat">
+              <svg class="step-svg" viewBox="0 0 400 210" aria-hidden="true">
+                <defs><clipPath id="waveClip"><rect x="196" y="20" width="194" height="170"/></clipPath></defs>
+                <g class="motor" transform="translate(98 105)">
+                  <circle class="stator" r="74"/>
+                  <g class="poles">
+                    <rect x="-7" y="-70" width="14" height="20" rx="2"/>
+                    <rect x="-7" y="-70" width="14" height="20" rx="2" transform="rotate(45)"/>
+                    <rect x="-7" y="-70" width="14" height="20" rx="2" transform="rotate(90)"/>
+                    <rect x="-7" y="-70" width="14" height="20" rx="2" transform="rotate(135)"/>
+                    <rect x="-7" y="-70" width="14" height="20" rx="2" transform="rotate(180)"/>
+                    <rect x="-7" y="-70" width="14" height="20" rx="2" transform="rotate(225)"/>
+                    <rect x="-7" y="-70" width="14" height="20" rx="2" transform="rotate(270)"/>
+                    <rect x="-7" y="-70" width="14" height="20" rx="2" transform="rotate(315)"/>
+                  </g>
+                  <g class="rotor">
+                    <circle r="44"/>
+                    <path class="teeth" d="M0-48v8M0 48v-8M-48 0h8M48 0h-8M33.9-33.9l-5.6 5.6M-33.9 33.9l5.6-5.6M-33.9-33.9l5.6 5.6M33.9 33.9l-5.6-5.6M18.4-44.3l-3 7.4M-18.4 44.3l3-7.4M44.3 18.4l-7.4-3M-44.3-18.4l7.4 3M-18.4-44.3l3 7.4M18.4 44.3l-3-7.4M-44.3 18.4l7.4-3M44.3-18.4l-7.4 3"/>
+                    <path class="index" d="M0 0V-34"/>
+                    <circle class="shaft" r="7"/>
+                  </g>
+                </g>
+                <g class="wave-lbls">
+                  <text x="200" y="27">STEP</text>
+                  <text x="200" y="87">DIR</text>
+                  <text x="200" y="147">IR_SENSE</text>
+                </g>
+                <g clip-path="url(#waveClip)">
+                  <g class="waves">
+                    <path class="w-step" d=""/>
+                    <path class="w-dir" d=""/>
+                    <path class="w-ir" d=""/>
+                  </g>
+                </g>
+              </svg>
+            </div>
+            <div class="screen-foot mono" aria-hidden="true"><span class="sf-cmd">DISPENSED</span><span class="sf-res" id="dispCount">0000</span></div>
+          </div>
+          <div class="build-copy">
+            <p class="build-meta"><span class="bm-co">Lipi Data Systems</span><span>2021 → 2022</span></p>
+            <h3 class="build-title">Self-service kiosks</h3>
+            <p>Firmware for three public-facing machines, from detection sensors to stepper motors, written to
+              customer specs with the application and hardware teams.</p>
+            <ul class="kiosks">
+              <li><strong>Metro token vending</strong><span>STM32 · FreeRTOS · sensors &amp; LEDs over USB/UART</span></li>
+              <li><strong>Passbook dispenser &amp; printing</strong><span>PIC · USB · motors &amp; sensors</span></li>
+              <li><strong>Vaccine dispenser</strong><span>STM32CubeMX · stepper motors · MISRA C</span></li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- Build 4: Protocol R&D -->
+        <article class="build build-flip reveal">
+          <div class="screen" data-anim="coap">
+            <div class="screen-bar">
+              <span class="ch ch2">DECODE · CoAP (RFC 7252)</span>
+              <span class="screen-run"><span class="run-dot"></span>UDP</span>
+            </div>
+            <div class="screen-body coap-body">
+              <div class="bits" aria-hidden="true"><span>0</span><span>8</span><span>16</span><span>24</span><span>31</span></div>
+              <div class="coap" id="coap" aria-hidden="true">
+                <div class="f" data-f="0" data-w="2"><b>V</b><i>1</i></div>
+                <div class="f" data-f="1" data-w="2"><b>T</b><i>0</i></div>
+                <div class="f" data-f="2" data-w="4"><b>TKL</b><i>4</i></div>
+                <div class="f" data-f="3" data-w="8"><b>Code</b><i>0.02</i></div>
+                <div class="f" data-f="4" data-w="16"><b>Message ID</b><i>0x7D34</i></div>
+                <div class="f" data-f="5" data-w="32"><b>Token</b><i>6E 62 69 6F</i></div>
+                <div class="f" data-f="6" data-w="32"><b>Options</b><i>Uri-Path: "meter"</i></div>
+                <div class="f" data-f="7" data-w="8"><b>Marker</b><i>0xFF</i></div>
+                <div class="f" data-f="8" data-w="24"><b>Payload</b><i>{ reading }</i></div>
+              </div>
+              <p class="coap-desc mono" id="coapDesc" aria-hidden="true">Code 0.02 = POST · confirmable request over UDP</p>
+            </div>
+          </div>
+          <div class="build-copy">
+            <p class="build-meta"><span class="bm-co">Secure Meters · TEG</span><span>R&amp;D</span></p>
+            <h3 class="build-title">Protocol libraries &amp; test tooling</h3>
+            <p>Exploration work in the Technical Exploration Group that turned into reusable building blocks for the
+              product teams.</p>
+            <ul class="ticks">
+              <li>A reusable Thrift protocol library</li>
+              <li>UDP and CoAP implementations for constrained devices</li>
+              <li>NB-IoT engine to STM32 controller over UART</li>
+              <li>ZoC scripts covering module communication and command flows</li>
+            </ul>
+            <ul class="chips"><li>Thrift</li><li>CoAP</li><li>UDP</li><li>UART</li><li>ZoC</li></ul>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ 0x05 SERIAL CONSOLE ============ -->
+    <section class="sec" id="console" aria-labelledby="console-title">
+      <div class="wrap console-grid">
+        <div class="console-copy">
+          <header class="sec-head reveal">
+            <p class="sec-tag"><span class="pad" aria-hidden="true"></span>0x05 · Serial console</p>
+            <h2 class="sec-title" id="console-title">Talk to the <em>firmware.</em></h2>
+            <p class="sec-lede">Modems answer AT commands. So does this portfolio. Type one, or tap a shortcut.</p>
+          </header>
+          <ul class="cmd-ref reveal" aria-label="Command shortcuts">
+            <li><button type="button" data-cmd="ATI"><code>ATI</code><span>Who is this?</span></button></li>
+            <li><button type="button" data-cmd="AT+SKILLS?"><code>AT+SKILLS?</code><span>Skill registers</span></button></li>
+            <li><button type="button" data-cmd="AT+EXP?"><code>AT+EXP?</code><span>Work history</span></button></li>
+            <li><button type="button" data-cmd="AT+EDU?"><code>AT+EDU?</code><span>Education</span></button></li>
+            <li><button type="button" data-cmd="AT+CSQ"><code>AT+CSQ</code><span>Signal quality</span></button></li>
+            <li><button type="button" data-cmd="AT+CONTACT?"><code>AT+CONTACT?</code><span>Reach me</span></button></li>
+          </ul>
+        </div>
+
+        <div class="term reveal" id="term">
+          <div class="term-bar">
+            <span class="term-leds" aria-hidden="true"><span class="tled" id="ledTx"></span>TX<span class="tled" id="ledRx"></span>RX</span>
+            <span class="term-title">COM7 · vsj-firmware</span>
+            <span class="term-cfg">115200 · 8N1</span>
+          </div>
+          <div class="term-out" id="termOut" aria-hidden="true"><div class="tl tl-dim">VSJ-5000 serial console. Type AT+HELP and press Enter.</div></div>
+          <div class="sr-only" id="termLive" role="log" aria-live="polite"></div>
+          <form class="term-in" id="termForm" autocomplete="off">
+            <label class="sr-only" for="termInput">AT command</label>
+            <span class="term-prompt" aria-hidden="true">&gt;</span>
+            <input id="termInput" name="cmd" type="text" spellcheck="false" autocapitalize="characters" autocomplete="off" placeholder="AT+HELP" enterkeyhint="send" maxlength="40">
+            <button class="term-send" type="submit">Send</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 0x06 OFF-BOARD ============ -->
+    <section class="sec sec-alt" id="offboard" aria-labelledby="off-title">
+      <div class="wrap">
+        <header class="sec-head reveal">
+          <p class="sec-tag"><span class="pad" aria-hidden="true"></span>0x06 · Off-board</p>
+          <h2 class="sec-title" id="off-title">Away from <em>the bench.</em></h2>
+        </header>
+
+        <div class="off-grid">
+          <article class="off-card off-edu reveal">
+            <h3 class="off-h">
+              <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11v5c3 2 9 2 12 0v-5"/><path d="M22 9v6"/></svg>
+              Education
+            </h3>
+            <ol class="edu">
+              <li>
+                <span class="edu-yr">2021</span>
+                <div><strong>B.Tech, Electronics &amp; Communication</strong><span>College of Technology and Engineering, MPUAT, Udaipur</span></div>
+                <span class="edu-score">7.15<small>/10</small></span>
+              </li>
+              <li>
+                <span class="edu-yr">2017</span>
+                <div><strong>Senior Secondary (XII)</strong><span>St. Gregorios Sr. Sec. School · CBSE</span></div>
+                <span class="edu-score">77.6<small>%</small></span>
+              </li>
+              <li>
+                <span class="edu-yr">2015</span>
+                <div><strong>Secondary (X)</strong><span>St. Gregorios Sr. Sec. School · CBSE</span></div>
+                <span class="edu-score">8.6<small>/10</small></span>
+              </li>
+            </ol>
+          </article>
+
+          <article class="off-card reveal">
+            <span class="off-ico"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3l3.5 6M17 3l-3.5 6"/><circle cx="12" cy="15" r="6"/><path d="m12 12 .9 1.8 2 .3-1.45 1.4.35 2-1.8-.95-1.8.95.35-2L9.1 14.1l2-.3z"/></svg></span>
+            <h3 class="off-h2">NCC 'C' Certificate</h3>
+            <p>Certificate holder in the National Cadet Corps, India's youth wing of the armed forces.</p>
+          </article>
+
+          <article class="off-card reveal">
+            <span class="off-ico"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg></span>
+            <h3 class="off-h2">Dharohar volunteer</h3>
+            <p>Active volunteer with Dharohar, a non-profit organisation of Secure Meters Ltd.</p>
+          </article>
+
+          <article class="off-card off-int reveal">
+            <h3 class="off-h2">Interests</h3>
+            <ul class="gpio">
+              <li><span class="gpio-pin">GPIO0</span>
+                <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M14.5 3.5 20.5 9.5 11 19a2 2 0 0 1-2.8 0L5 15.8a2 2 0 0 1 0-2.8z"/><path d="M5 15.8 2.5 18.3l3.2 3.2L8.2 19"/><circle cx="19" cy="19" r="2.2"/></svg>Cricket</li>
+              <li><span class="gpio-pin">GPIO1</span>
+                <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11h15a6 6 0 0 1-6 7H9a6 6 0 0 1-6-7z"/><path d="M18 12.5h3.5"/><path d="M8 4c-.8 1 .8 2 0 3.5M12 4c-.8 1 .8 2 0 3.5"/></svg>Cooking</li>
+              <li><span class="gpio-pin">GPIO2</span>
+                <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m15.5 8.5-2 5-5 2 2-5z"/></svg>Travelling</li>
+              <li><span class="gpio-pin">GPIO3</span>
+                <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h10v6.5a5 5 0 0 1-10 0z"/><path d="M13 8h8v6a5 5 0 0 1-9.4 2.4"/><path d="M6 8h.01M10 8h.01M6.5 12.5a2.5 2.5 0 0 0 3 0M16 12h.01M19 12h.01M16 16.5a2.5 2.5 0 0 1 3 0"/></svg>Theatre</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 0x07 CONTACT ============ -->
+    <section class="sec contact" id="contact" aria-labelledby="contact-title">
+      <div class="contact-bg" aria-hidden="true"><div class="perf"></div></div>
+      <div class="wrap contact-grid">
+        <div class="contact-copy">
+          <header class="sec-head reveal">
+            <p class="sec-tag"><span class="pad" aria-hidden="true"></span>0x07 · Open a connection</p>
+            <h2 class="sec-title sec-title-xl" id="contact-title">Let's build something <em>that ships.</em></h2>
+            <p class="sec-lede">A firmware problem, a role, or just a good conversation about embedded systems: email is the fastest way to reach me.</p>
+          </header>
+
+          <ul class="cc-list reveal">
+            <li class="cc">
+              <span class="cc-ico"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></span>
+              <div class="cc-txt"><span class="cc-lbl">Email</span><a class="cc-val" id="emailLink" href="mailto:vishwajeetsinghjhala.jbltk@gmail.com">vishwajeetsinghjhala.jbltk@gmail.com</a></div>
+              <button class="cc-copy" id="copyEmail" type="button" aria-label="Copy email address">
+                <svg class="i i-copy" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>
+                <svg class="i i-ok" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg>
+              </button>
+            </li>
+            <li class="cc">
+              <span class="cc-ico"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 10.5V17M8 7.2v.01M12 17v-6.5M12 13.2a2.7 2.7 0 0 1 5.2-1v4.8"/></svg></span>
+              <div class="cc-txt"><span class="cc-lbl">LinkedIn</span><a class="cc-val" href="https://www.linkedin.com/in/vishwajeet-singh-jhala-406051179/" target="_blank" rel="noopener noreferrer">in/vishwajeet-singh-jhala</a></div>
+              <svg class="i cc-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
+            </li>
+            <li class="cc">
+              <span class="cc-ico"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-12a7 7 0 0 1 14 0c0 5.8-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/></svg></span>
+              <div class="cc-txt"><span class="cc-lbl">Location</span><span class="cc-val">Hyderabad, India · from Udaipur, open to relocate</span></div>
+            </li>
+          </ul>
+        </div>
+
+        <form class="tx reveal" id="txForm" novalidate>
+          <div class="tx-bar">
+            <span class="tx-title">Packet composer</span>
+            <span class="tx-route mono">POST /hello · CON</span>
+          </div>
+          <div class="tx-body">
+            <div class="field">
+              <label for="txName">Your name</label>
+              <input id="txName" name="name" type="text" autocomplete="name" required maxlength="80" placeholder="Ada Lovelace">
+            </div>
+            <div class="field">
+              <label for="txEmail">Your email</label>
+              <input id="txEmail" name="email" type="email" autocomplete="email" required maxlength="120" placeholder="ada@example.com">
+            </div>
+            <div class="field">
+              <label for="txMsg">Message</label>
+              <textarea id="txMsg" name="message" rows="5" required maxlength="2000" placeholder="Hi Vishwajeet, I'm working on…"></textarea>
+            </div>
+            <div class="tx-actions">
+              <button class="btn btn-gold" type="submit">
+                <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m22 2-7 20-4-9-9-4z"/><path d="M22 2 11 13"/></svg>
+                <span>Transmit</span>
+              </button>
+              <div class="tx-meter" aria-hidden="true"><span class="tx-meter-fill" id="txFill"></span></div>
+            </div>
+            <p class="tx-status" id="txStatus" role="status"></p>
+            <p class="tx-note">Opens your email app with the message ready to send. Nothing is stored on this site.</p>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="foot">
+    <div class="wrap foot-inner">
+      <p class="foot-name">© <span id="year">2026</span> Vishwajeet Singh Jhala</p>
+      <p class="foot-mid mono">Hand-built bare-metal: HTML, CSS &amp; JS. No frameworks, no trackers. <span class="uptime">uptime <span id="uptime">00:00:00</span></span></p>
+      <a class="reset" href="#top">
+        <span class="reset-btn" aria-hidden="true"></span>
+        <span>RESET</span>
+      </a>
+    </div>
+  </footer>
+</body>
+</html>

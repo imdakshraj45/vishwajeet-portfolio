@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' data:; object-src 'none'; base-uri 'self'">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#090b0a">
+  <title>HardFault: page not found · Vishwajeet Singh Jhala</title>
+  <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/css/styles.css">
+  <script src="/assets/js/theme-init.js"></script>
+</head>
+<body>
+  <div class="nf-page">
+    <div class="perf" aria-hidden="true"></div>
+    <main class="nf">
+      <p class="sec-tag"><span class="pad" aria-hidden="true"></span>0x404 · HardFault</p>
+      <pre class="nf-dump" aria-label="Fault report: the requested address is not mapped"><b>HardFault_Handler()</b>
+  PC    = 0x08000404   <i>// you were here</i>
+  MMFAR = 0x00000404   <em>page not mapped</em>
+  CFSR  = 0x00000082   <i>DACCVIOL | MMARVALID</i></pre>
+      <h1 class="nf-title">This address isn't in memory.</h1>
+      <p class="nf-sub">The page may have moved, or the link has a typo. A reset will take you back home.</p>
+      <a class="btn btn-gold" href="/">
+        <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/></svg>
+        <span>Reset to homepage</span>
+      </a>
+    </main>
+  </div>
+</body>
+</html>
